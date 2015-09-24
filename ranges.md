@@ -7,4 +7,6 @@ Range syntax expresses a tuple consisting of a low value and a high value. It is
     {
         case (0 to 7) Blam(value);
         case (8 to 11, 13, 22 to 39) Zap(value);
-    {
+    }
+    
+    if (value in 9 to 40) Explode(value);
