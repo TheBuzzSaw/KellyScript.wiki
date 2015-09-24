@@ -1,0 +1,1 @@
+Range syntax expresses a range tuple consisting of a low value and a high value: `low to high` or `1 to 3`.
