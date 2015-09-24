@@ -1,9 +1,7 @@
-    /// Switch statements will use a structure closer to that of if-statements:
-    /// they are one line unless you use braces.
-    
-    /// No more break statements. The _default_ behavior is breaking out of a block.
-    /// Fallthrough is achieved through either comma-separates lists or 'jump' keyword.
-    
+Switch statements will use a structure closer to that of if-statements: they are one line unless you use braces.
+
+No more break statements. The _default_ behavior is breaking out of a block. Fallthrough is achieved through either comma-separates lists or 'jump' keyword.
+
     switch (value)
     {
         // One line style.
