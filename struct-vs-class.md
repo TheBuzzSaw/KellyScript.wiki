@@ -22,4 +22,4 @@ This allows the programmer to reason about these data structures as if they were
     Vector<Int32> values3{2, 2, 9};
     values3 = values; // Destroy content of 'values3'. Move the content of 'values' into 'values3'.
 
-This structured approach to class definition means we cannot have self-referencing pointers. (Good riddance!)
+This structured approach to class definition means we cannot have self-referencing pointers. (Good riddance!) One result of this clean separation of behavior is that structs cannot have class data members. This is due to the fact that structs inherently copy (thus do not mark the other value as uninitialized) and have no destructor (thus cannot cleanup class components). The reverse relation is fine: classes may have struct data members.
